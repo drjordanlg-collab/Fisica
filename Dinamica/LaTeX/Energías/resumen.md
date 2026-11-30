@@ -46,7 +46,7 @@ El alcance teórico (xmax) es qué tan lejos llega según la teoría del punto I
 
 El error porcentual es la comparación entre ambas
 
-e \=100 $\frac{\left|{{x}_{max}-{x}_{e}}\right|}{{x}_{e}}$
+e \=100 $\frac{\left|{{x}}_{max}-{x}_{e}}\right|}{{x}_{e}}$
 
 Subirán un vídeo corto entre 20 y 60 seg, pondrán el enlace
 

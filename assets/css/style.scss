@@ -1,0 +1,225 @@
+---
+---
+
+@import "{{ site.theme }}";
+@import url('https://googleapis.com');
+
+/* 1. Amplía el contenedor principal */
+.wrapper {
+  width: 1140px;
+  max-width: 92%;
+}
+
+/* 2. Tipografía oficial de Ubuntu */
+body {
+  background-color: #300A24;
+  font-family: 'Ubuntu', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 14px;
+  line-height: 1.7;
+  color: #333333;
+}
+
+/* Título principal estilo Ubuntu (para páginas y entradas) */
+section h1,
+.blog-post h1 {
+  font-family: 'Ubuntu', sans-serif;
+  font-weight: 700;
+  font-size: 1.9rem;
+  color: #ffffff;
+  background-color: #300A24; /* Berenjena oscuro Ubuntu */
+  padding: 16px 24px;        /* Espacio interno para que luzca el fondo */
+  border-radius: 10px;       /* Corregido: sin la 'o' */
+  border-left: 6px solid #E95420; /* Detalle naranja Ubuntu */
+  letter-spacing: -0.02em;
+  margin-bottom: 24px;
+  box-shadow: 0 4px 10px rgba(48, 10, 36, 0.15);
+}
+
+h2, h3, h4 {
+  font-family: 'Ubuntu', sans-serif;
+  font-weight: 700;
+  color: #300A24;
+  letter-spacing: -0.02em;
+}
+
+h3 { font-size: 1.35rem; margin-top: 1.8rem; }
+
+code, pre {
+  font-family: 'Fira Code', monospace;
+  font-size: 0.9em;
+}
+
+/* 3. Barra lateral izquierda estilo Ubuntu */
+header {
+  width: 280px;
+  background: linear-gradient(160deg, #300A24 0%, #5E2750 100%);
+  color: #F7F7F7;
+  padding: 30px 25px;
+  border-radius: 12px;
+  border-top: 5px solid #E95420;
+  box-shadow: 0 8px 20px rgba(48, 10, 36, 0.2);
+  box-sizing: border-box;
+}
+
+header h1 {
+  background-color: transparent;
+  padding: 0;
+  box-shadow: none;
+  border: none;
+  font-size: 1.8rem;
+}
+
+header h1 a,
+header a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+header a:hover {
+  color: #FF8E66;
+}
+
+header img {
+  border-radius: 50%;
+  border: 3px solid #E95420;
+  margin-bottom: 15px;
+}
+
+/* 4. Columna derecha */
+section {
+  width: 780px;
+  background-color: #ffffff;
+  padding: 35px 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+  box-sizing: border-box;
+}
+
+/* 5. Ajuste automático para celulares y pantallas pequeñas */
+@media print, screen and (max-width: 1060px) {
+  .wrapper {
+    width: auto;
+  }
+  header, section {
+    float: none;
+    position: static;
+    width: auto;
+    max-width: 100%;
+  }
+  header {
+    margin-bottom: 30px;
+  }
+}
+
+/* 6. Estilo moderno para la tabla de materias */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0 30px 0;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(48, 10, 36, 0.08);
+}
+
+th {
+  background-color: #300A24;
+  color: #ffffff;
+  font-weight: 600;
+  text-align: left;
+  padding: 14px 16px;
+  border-bottom: 3px solid #E95420;
+}
+
+td {
+  padding: 14px 16px;
+  border-bottom: 1px solid #EAEAEA;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #FAF8F9;
+}
+
+tbody tr:hover {
+  background-color: #F5EBF1;
+  transition: background-color 0.2s ease;
+}
+
+td:last-child a {
+  display: inline-block;
+  background-color: #E95420;
+  color: #ffffff;
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-size: 0.9em;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 0.2s ease;
+}
+
+td:last-child a:hover {
+  background-color: #C74112;
+  color: #ffffff;
+}
+
+footer { display: none; }
+
+/* --- DISEÑO AUTOMÁTICO PARA ENTRADAS DE BLOG --- */
+.blog-post {
+  max-width: 740px;
+  margin: 20px auto;
+
+  .entry-content {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #333333;
+
+    a {
+      color: #E95420;    
+      text-decoration: none;
+      font-weight: bold;
+      &:hover {
+        color: #C74112;
+      }
+    }
+  }
+}
+
+
+/* ************************** */
+
+elemento {
+}
+.markdown-body > :last-child {
+  margin-bottom: 0 !important;
+}
+.blog-post {
+  max-width: 740px;
+  margin: 20px auto;
+
+    margin-bottom: 20px;
+
+}
+article, aside, details, figcaption, figure, footer, header, main, menu, nav, section {
+  display: block;
+}
+* {
+  box-sizing: border-box;
+}
+.markdown-body{background-color: #F7F7F7;
+ /* El marco y su redondeo */
+  border: 3px solid #FF8E66;
+  border-radius: 24px;
+  
+  /* Espacio exterior para que se noten las esquinas redondeadas */
+  margin: 16px; 
+  
+  /* Hace que el marco ocupe al menos toda la altura de la pantalla */
+  min-height: calc(100vh - 32px); 
+  
+  /* Evita que el borde o padding sumen tamaño extra y generen scroll horizontal */
+  box-sizing: border-box; 
+  
+  /* Evita que el contenido interno sobresalga de las esquinas curvas */
+  overflow-x: hidden;  
+}

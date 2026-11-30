@@ -1,0 +1,75 @@
+% !TeX root =../principal02.tex
+\graphicspath{ {temas/cinetica/imagenes/} } 
+\section{Ejercicios}
+\parte{Ejercicios}[\begin{itemize}
+    \item Se proponen ejercicios interesantes \end{itemize}]
+
+
+% *****************************
+\subsection{Doble velocidad}
+\begin{frame}{Ejercicio: Doble velocidad}
+\begin{ejercicio}[Doble velocidad]
+Si la energía cinética de un sistema es $K_0$ ¿Qué proporción tendrá la energía cinética final si se dobla su velocidad?
+\end{ejercicio}
+\pause
+\[ K_0 = \dfrac{1}{2} m\, v_0^2 \]
+La energía final
+\[ 
+\begin{align}
+K &= \dfrac{1}{2} m\, (2v_0)^2\\
+    &= \dfrac{1}{2}\quad 4\, m\, v_0^2 \\
+    &= 4 \left( \dfrac{1}{2} m\, v_0^2 \right) \\
+    &= 4 K_0
+\end{align}
+\]
+\respuesta{\text{La energía final se cuatriplica}}
+\end{frame}
+
+% ------------------------
+\subsection{Doble masa}
+\begin{frame}{Doble masa}
+\begin{ejercicio}[Doble masa]
+Si la energía cinética de un sistema es $K_0$ ¿Qué proporción tendrá la energía cinética final si se dobla su masa?
+\end{ejercicio}
+
+\pause
+\[ K_0 = \dfrac{1}{2} m\, v_0^2 \]
+La energía final
+\[ 
+\begin{align}
+K &= \dfrac{1}{2} (2m) v_0^2\\
+    &= 2 \left( \dfrac{1}{2} m\, v_0^2 \right) \\
+    &= 2 K_0
+\end{align}
+\]
+\respuesta{\text{La energía final se duplica}}
+\end{frame}
+
+% ------------------------
+\subsection{Cantinero}
+\begin{frame}{Cantinero}
+\begin{ejercicio}[Cantinero]
+Un cantinero arroja un tarro de cerveza sobre la barra a \SI{2.5}{\m\per\s}, de tal manera, que le llega justo al cliente \SI{1.5}{\m} después de haber sido arrojada.
+
+¿Qué coeficiente de fricción tiene la barra con la jarra de cerveza?
+\end{ejercicio}
+
+\pause
+\[ W = \dfrac{1}{2} m\, v^2 - \dfrac{1}{2} m\, v_0^2 \]
+El trabajo de fricción puede escribirse de la forma
+\[ W = -fd = -\mu N\, d= -\mu\, mg\, d
+\]
+Entonces
+\[ -\mu\, mg\, d = \dfrac{1}{2} m\, v^2 - \dfrac{1}{2} m\, v_0^2 \]
+\end{frame}
+
+% ------------------------
+\begin{frame}
+Sustituyendo datos
+\[ -\mu\, m\left( \SI{9.81}{\m\per\s\squared} \right)(\SI{1.5}{\m}) = \dfrac{1}{2} m\, (0)^2 - \dfrac{1}{2} m\, \left( \SI{2.5}{\m\per\s} \right)^2 \]
+Simplificando
+\[ \mu\, \left( \SI{9.81}{\m\per\s\squared} \right)(\SI{1.5}{\m}) = \dfrac{1}{2} \left( \SI{2.5}{\m\per\s} \right)^2 \]
+Despejando
+\[ \mu= \dfrac{ \left( \SI{2.5}{\m\per\s} \right)^2 }{2 \left ( \SI{9.81}{\m\per\s\squared} \right)(\SI{1.5}{\m}) } \]
+\respuesta[box]{\mu=0.2124}
+\end{frame}

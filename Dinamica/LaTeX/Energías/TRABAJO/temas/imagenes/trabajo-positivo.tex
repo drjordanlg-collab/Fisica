@@ -1,0 +1,65 @@
+% !TeX root =../../principal02.tex
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[>=stealth, scale=0.05] 
+    % El scale=0.05 ajusta las magnitudes de 50N y 20m a la página de Beamer
+
+    % 1. Definición de puntos clave
+    \coordinate (O) at (0,0);
+    \coordinate (EjeX) at (25,0); 
+
+    % 2. Ejes Cartesianos de fondo (líneas tenues)
+    % Ajustados los límites para que se encuadre bien la fuerza a 70°
+    \draw[->, gray!80] (-10,0) -- (35,0) node[right] {$x$};
+    \draw[->, gray!80] (0,-10) -- (0,55) node[above] {$y$};
+
+    % 3. LÍNEA DE ACCIÓN (Prolongación del desplazamiento en ambas direcciones)
+    \draw[gray, dotted, thick] (10:-15) -- (10:55);
+
+    % 4. DIBUJO DE LA CAJA (Objeto)
+    % Dibujamos un rectángulo centrado en el origen pero rotado 10 grados
+    \draw[rotate=10, fill=blue!10, thick] (-3,-2) rectangle (3,2);
+    % Pequeño suelo inclinado de referencia debajo de la caja
+    \draw[rotate=10, gray, thin] (-5,-2) -- (5,-2);
+
+    % 5. Vector de Desplazamiento (x = 20m a 10°)
+    \draw[->, blue, very thick] (O) -- (10:20) coordinate (X) 
+        node[midway, below right] {$\vec{x}$};
+
+    % 6. Vector de Fuerza (F = 50N a 70°)
+    \draw[->, red, very thick] (O) -- (70:50) coordinate (F) 
+        node[midway, left] {$\vec{F}$};
+
+    % 7. TRUCO DE PROYECCIÓN (Línea hacia la trayectoria y componente paralela)
+    % Calculamos la proyección ortogonal de F sobre la recta O-X
+    \coordinate (Proj) at ($(O)!(F)!(X)$);
+    
+    % Línea de proyección discontinua desde la punta de F hasta la línea de acción
+    \draw[orange!80!black, dashed, thick] (F) -- (Proj);
+    
+    % Vector de la componente de la fuerza sobre el desplazamiento (F_efectiva)
+    \draw[->, orange!80!black, ultra thick, dashed] (O) -- (Proj) 
+        node[midway, above left] {$\vec{F}_{\text{efectiva}}$};
+
+    % Simbolito de ángulo recto (90°) en la proyección
+    % Reducido el tamaño del símbolo (0.25 en escala de dibujo / aprox 5 unidades) para que sea proporcional
+    %\draw[orange!80!black, thin] ($(Proj)!5!(F)$) -- ($(Proj)!5!(F)+(Proj)!5!(O)-(Proj)$) -- ($(Proj)!5!(O)$);
+
+    % 8. ARCOS DE ÁNGULOS
+    % Ángulo del Desplazamiento desde el eje X (10°)
+    % Se usa tikz \draw para mantener la consistencia con el ángulo theta
+    \draw[->, gray!80!black, thin] (0:12) arc (0:10:12);
+    \node[gray!80!black, scale=0.8] at (5:16) {$\alpha = 10^\circ$};
+        
+    % ÁNGULO ENTRE AMBOS VECTORES (60°)
+    % Dibuja un arco con flechas desde los 10° hasta los 70° con radio de 10 unidades
+    \draw[<->, red!80!black, thick] (10:10) arc (10:70:10);
+    \node[red!80!black] at (40:14) {$\theta = 60^\circ$};
+
+    % 9. Etiquetas finales en las puntas de las flechas
+    \node[blue, right] at (X) {$(\SI{20}{\m}, \ang{10})$};
+    \node[red, above] at (F) {$(\SI{50}{\N}, \ang{70})$};
+
+\end{tikzpicture}
+\end{figure}

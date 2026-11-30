@@ -1,0 +1,15 @@
+\begin{tikzpicture}[scale=0.8]
+                % Suelo
+                \draw[thick] (0,0) -- (4,0);
+                \node[below] at (2,0) {\small Suelo ($y=0$)};
+                % Mesa
+                \draw[fill=brown!30] (0.5,0) rectangle (3.5,1.5);
+                \node[right] at (3.5,1.5) {\small Mesa ($1.5\text{ m}$)};
+                % Caja inicial
+                \draw[fill=blue!30] (1.5,1.5) rectangle (2.5,2.2);
+                \node at (2,1.85) {\small $2\text{ kg}$};
+                % Posición final (punteada)
+                \draw[dashed, fill=blue!10] (1.5,3.5) rectangle (2.5,4.2);
+                \draw[->, thick, teal] (2,2.3) -- (2,3.4);
+                \node[right] at (3.5,3.5) {\small Estante ($3.5\text{ m}$)};
+            \end{tikzpicture}

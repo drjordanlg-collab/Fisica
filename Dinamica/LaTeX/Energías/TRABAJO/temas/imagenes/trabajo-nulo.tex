@@ -1,0 +1,54 @@
+% !TeX root =../../principal02.tex
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[>=stealth, scale=0.05] 
+    % El scale=0.05 ajusta las magnitudes de 50N y 20m a la página de Beamer
+
+    % 1. Definición de puntos clave
+    \coordinate (O) at (0,0);
+    \coordinate (EjeX) at (25,0); 
+
+    % 2. Ejes Cartesianos de fondo (líneas tenues)
+    % Se amplió el eje x hacia la izquierda (-20) porque la fuerza a 100° se inclina ligeramente hacia el segundo cuadrante
+    \draw[->, gray!80] (-20,0) -- (35,0) node[right] {$x$};
+    \draw[->, gray!80] (0,-10) -- (0,55) node[above] {$y$};
+
+    % 3. LÍNEA DE ACCIÓN (Prolongación del desplazamiento en ambas direcciones)
+    \draw[gray, dotted, thick] (10:-15) -- (10:55);
+
+    % 4. DIBUJO DE LA CAJA (Objeto)
+    % Dibujamos un rectángulo centrado en el origen pero rotado 10 grados
+    \draw[rotate=10, fill=blue!10, thick] (-3,-2) rectangle (3,2);
+    % Pequeño suelo inclinado de referencia debajo de la caja
+    \draw[rotate=10, gray, thin] (-5,-2) -- (5,-2);
+
+    % 5. Vector de Desplazamiento (x = 20m a 10°)
+    \draw[->, blue, very thick] (O) -- (10:20) coordinate (X) 
+        node[midway, below right] {$\vec{x}$};
+
+    % 6. Vector de Fuerza (F = 50N a 100°)
+    \draw[->, red, very thick] (O) -- (100:50) coordinate (F) 
+        node[midway, left] {$\vec{F}$};
+
+    % 7. INDICADOR DE PERPENDICULARIDAD (Ángulo recto en el origen)
+    % Al ser theta = 90°, la proyección cae en el origen y la F_efectiva es cero.
+    % Dibujamos el cuadradito de 90° directamente entre la trayectoria y la fuerza.
+    \draw[orange!80!black, thin] (10:5) -- ($(10:5)+(100:5)$) -- (100:5);
+
+    % 8. ARCOS DE ÁNGULOS
+    % Ángulo del Desplazamiento desde el eje X (10°)
+    \draw[->, gray!80!black, thin] (0:12) arc (0:10:12);
+    \node[gray!80!black, scale=0.8] at (5:16) {$\alpha = 10^\circ$};
+        
+    % ÁNGULO ENTRE AMBOS VECTORES (90°)
+    % Dibuja un arco con flechas desde los 10° hasta los 100° con un radio de 12 unidades
+    \draw[<->, red!80!black, thick] (10:12) arc (10:100:12);
+    \node[red!80!black] at (55:16) {$\theta = 90^\circ$};
+
+    % 9. Etiquetas finales en las puntas de las flechas
+    \node[blue, right] at (X) {$(\SI{20}{\m}, \ang{10})$};
+    \node[red, above left] at (F) {$(\SI{50}{\N}, \ang{100})$};
+
+\end{tikzpicture}
+\end{figure}

@@ -1,0 +1,81 @@
+% !TeX root =../principal02.tex
+
+\graphicspath{ {temas/imagenes/} } 
+
+% ******************************
+\section{¿Qué tan eficaz es la fuerza para desplazar la maleta?}
+\parte[¿Qué tan eficaz es la fuerza para desplazar la maleta?]{Problemática}[\begin{itemize}
+    \item Por medio de un problema imaginario de jalar una maleta se obtendrá la \emph{fórmula} del Trabajo \end{itemize}]
+\subsection{Enunciando el problema}
+
+\begin{frame}{¿Qué tan eficaz es la fuerza para desplazar la maleta?}
+
+\begin{columns}[c]
+    \begin{column}{0.25\textwidth}
+    \includegraphics[width=0.8\linewidth]{jalando_maleta.png}
+    \end{column}
+        
+    \begin{column}{0.5\textwidth}
+    \begin{ejercicio}[Desplazando la maleta por el aeropuerto\\]
+    Supongamos que Susi está en un aeropuerto jalando una maleta de masa \SI{55}{\kg}, aplicando una fuerza de \SI{500}{\N} produciendo un ángulo de \ang{60} con respecto a la horizontal.
+    
+    ¿Qué tan eficiente es la fuerza para desplazar la maleta una distancia de \SI{10}{\m} a lo largo del piso?
+    
+    No considere la fricción
+  \end{ejercicio}
+        \end{column}
+        
+    \end{columns}
+\end{frame}
+
+% *****************************
+\subsection{Solución}
+\begin{frame}{Desplazando la maleta por el aeropuerto - Solución}
+
+\begin{columns}[c]
+\begin{column}{0.25\textwidth}
+    \includegraphics[width=\linewidth]{jalando_maleta-vector.png}
+\end{column}        
+
+\begin{column}{0.6\textwidth}
+La fuerza aplicada $\vec{F}$ tiene dos componentes:
+\begin{itemize}
+    \item Paralela al suelo $F_x = (\SI{500}{\N}) \cos(\ang{60})$
+    \item Perpendicular al suelo $F_y = (\SI{500}{\N}) \sin(\ang{60})$
+\end{itemize}
+
+Tienen las siguientes características:
+\begin{itemize}
+    \item $F_x$ es la que desplaza la maleta sobre el suelo, por lo que es la que nos interesa, en este documento vamos a llamarle \emph{Fuerza efectiva}.
+    \item $F_y$ intenta levantar la maleta, por lo que no contribuye al desplazamiento sobre el suelo.
+\end{itemize}
+\end{column}
+\end{columns}
+
+\end{frame}
+
+% *****************************
+\begin{frame}
+
+\begin{columns}[c]
+    \begin{column}{0.3\textwidth}
+    \includegraphics[width=\linewidth]{jalando_maleta-trabajo.png}
+    \end{column}
+    
+    \begin{column}{0.65\textwidth}
+    Entonces la fuerza efectiva $F_x = (\SI{500}{\N}) \cos(\ang{60})$ es la que contribuye al desplazamiento a lo largo de $x=\SI{10}{\m}$.
+    
+    Así que proponemos una variable $W$ de la forma:
+    \[ 
+\begin{aligned}
+W &= F_x \cdot x \\
+  &= (\SI{500}{\N}) \cos(\ang{60}) \cdot (\SI{10}{\m})
+\end{aligned}
+\]
+
+Así que
+
+\textcolor{red}{$W=\SI{2500}{\J}$}
+\end{column}
+\end{columns}
+\end{frame}

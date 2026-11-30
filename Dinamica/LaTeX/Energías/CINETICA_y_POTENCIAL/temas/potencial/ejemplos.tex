@@ -1,0 +1,144 @@
+\section{Ejemplos}
+\parte{Ejemplos}[\begin{itemize}
+    \item Algunos ejercicios \end{itemize}]
+
+%*************************************
+% --- DIAPOSITIVA 1: PLANTEAMIENTO ---
+\subsection{Ejemplo 1: Energía Potencial Gravitacional}
+\begin{frame}{Ejemplo 1: Energía Potencial Gravitacional}
+    \begin{columns}
+        \begin{column}{0.45\textwidth}
+            \centering
+            \input{temas/potencial/imagenes/ejercicio_gravitacional1}
+        \end{column}
+        
+        \begin{column}{0.55\textwidth}
+            \begin{block}{El Reto}
+                Subimos una caja de $m = \SI{2}{\kg}$ desde una mesa (\SI{1.5}{\m}) hasta un estante (\SI{3.5}{\m}).
+            \end{block}
+            \vspace{0.3cm}
+            Calcula $\Delta U_g$ tomando como referencia ($y=0$):
+            \begin{itemize}
+                \item[\textbf{a)}] El suelo.
+                \item[\textbf{b)}] La superficie de la mesa.
+            \end{itemize}
+            \vspace{0.2cm}
+            \footnotesize{\textit{(Usa $g = \SI{9.81}{\m\per\s\squared}$)}}
+        \end{column}
+    \end{columns}
+\end{frame}
+
+% --- DIAPOSITIVA 2: SOLUCIÓN PASO A PASO ---
+\begin{frame}{Ejemplo 1: Solución}
+    \textbf{a) Referencia en el suelo ($y=0$):} 
+    \begin{itemize}
+        \item $h_0 = \SI{1.5}{\m}$ \quad y \quad $h_f = \SI{3.5}{\m}$
+        \item $\Delta U_g = mg\, h_f - mg\, h_0 = (2)(9.81)(3.5) - (2)(9.81)(1.5)$\\ $\qquad =(2)(9.81)(3.5-1.5)= \mathbf{\SI{39.24}{\J}}$ 
+    \end{itemize}
+    
+    \vspace{0.3cm}
+    \textbf{b) Referencia en la mesa ($y=0$):} 
+    \begin{itemize}
+        \item $h_0 = \SI{0}{\m}$ \quad y \quad $h_f = 3.5 - 1.5 = \SI{2.0}{\m}$ 
+        \item $\Delta U_g = mg h_f - mg h_0 = (2)(9.81)(2.0) - (2)(9.81)(0)$\\ $\qquad = (2)(9.81)(2-0) = \mathbf{\SI{39.24}{\J}}$
+    \end{itemize}
+
+    \begin{alertblock}{Conclusión}
+        El cambio de energía potencial ($\Delta U_g$) es independiente del nivel de referencia.
+    \end{alertblock}
+\end{frame}
+
+%*************************************
+% --- DIAPOSITIVA 1: PLANTEAMIENTO ---
+\subsection{Ejemplo 2: Energía Potencial Elástica}
+\begin{frame}{Ejemplo 2: Energía Potencial Elástica}
+    \begin{block}{El Reto}
+        Un resorte horizontal con constante $k = \SI{400}{\N\per\m}$ se comprime $\SI{5}{\cm}$ desde su posición de equilibrio ($x=0$).
+    \end{block}
+    
+    \vspace{0.4cm}
+    \centering
+    \begin{tikzpicture}[scale=1]
+        % Pared y piso
+        \draw[thick] (0,0) -- (6,0);
+        \draw[thick] (0,0) -- (0,1.5);
+        % Resorte comprimido
+        \draw[thick, decorate, decoration={coil, aspect=0.4, segment length=4pt, amplitude=5pt}] (0,0.5) -- (2.5,0.5);
+        % Masa
+        \draw[fill=orange!40] (2.5,0) rectangle (3.3,1);
+        \node at (2.9,0.5) {$m$};
+        % Línea de equilibrio
+        \draw[dashed, red] (4.5,0) -- (4.5,1.4) node[above] {\small Equilibrio ($x=0$)};
+        % Cota de compresión
+        \draw[<->, blue, thick] (3.3,0.5) -- (4.5,0.5) node[midway, above] {\small $x = \SI{-5}{\cm}$};
+    \end{tikzpicture}
+    
+    \vspace{0.3cm}
+    \begin{flushleft}
+        \textbf{Pregunta:} ¿Cuánta energía potencial elástica almacena el sistema? ¿Qué pasaría si en lugar de comprimirlo se \textit{estirara} $\SI{5}{\cm}$?
+    \end{flushleft}
+\end{frame}
+
+% --- DIAPOSITIVA 2: SOLUCIÓN PASO A PASO ---
+\begin{frame}{Ejemplo 2: Solución}
+    \textbf{1. Conversión de unidades (¡Cuidado aquí!):} 
+    \[ x = \SI{-5}{\cm} = \SI{-0.05}{\m} \] 
+    \textbf{2. Cálculo de la energía almacenada ($x_0 = 0$):} 
+    \[ U_e = \frac{1}{2}k x^2 = \frac{1}{2}\left( \SI{400}{\N\per\m} \right)( \SI{-0.05}{\m} )^2 = \mathbf{\SI{0.5}{\J}} \]
+    
+    \begin{block}{¿Y si se estira \SI{5}{\cm} ($x = \SI{+0.05}{\m}$)?}
+        Como el desplazamiento está elevado al cuadrado ($x^2$), el signo desaparece. Almacenaría exactamente los mismos $\mathbf{\SI{0.5}{\J}}$.
+    \end{block}
+\end{frame}
+
+% *******************************
+% --- DIAPOSITIVA 1: PLANTEAMIENTO ---
+\subsection{Ejemplo 3: Sistema Combinado (Gravedad y Resorte)}
+\begin{frame}{Ejemplo 3: Sistema Combinado (Gravedad y Resorte)}
+    \begin{columns}
+        \begin{column}{0.4\textwidth}
+            \centering
+            \begin{tikzpicture}[scale=0.85]
+                % Piso
+                \draw[thick] (0,0) -- (3,0);
+                % Resorte en reposo (punteado)
+                \draw[dashed, gray] (0.5,1.5) -- (2.5,1.5);
+                \node[right, gray] at (2.5,1.5) {\tiny Reposo};
+                % Resorte comprimido
+                \draw[thick, decorate, decoration={coil, aspect=0.4, segment length=3pt, amplitude=5pt}] (1.5,0) -- (1.5,1.0);
+                % Bloque encima
+                \draw[fill=blue!30] (1.0,1.0) rectangle (2.0,1.7);
+                \node at (1.5,1.35) {\small $m$};
+                % Cota de compresión
+                \draw[<->, red, thick] (0.8,1.0) -- (0.8,1.5) node[midway, left] {\small $x$};
+            \end{tikzpicture}
+        \end{column}
+        
+        \begin{column}{0.6\textwidth}
+            \begin{block}{El Reto}
+                Un bloque de $m = \SI{5}{\kg}$ descansa sobre un resorte vertical ($k = \SI{1000}{\N\per\m}$), comprimiéndolo.
+            \end{block}
+            \vspace{0.2cm}
+            \textbf{Calcula:}
+            \begin{enumerate}
+                \item ¿Cuánto se comprime el resorte ($x$) en equilibrio?
+                \item ¿Cuál es la energía potencial elástica ($U_e$) almacenada?
+            \end{enumerate}
+        \end{column}
+    \end{columns}
+\end{frame}
+
+% --- DIAPOSITIVA 2: SOLUCIÓN PASO A PASO ---
+\begin{frame}{Ejemplo 3: Solución}
+    \textbf{1. Calculamos la compresión en equilibrio ($\sum F_y = 0$):}
+    \[ F_e - w = 0 \implies kx = mg \] 
+    \[ x = \frac{mg}{k} = \frac{(\SI{5}{\kg}) \left( \SI{9.81}{\m\per\s\squared} \right)}{ \SI{1000}{\N\per\m}} = \mathbf{ \SI{0.049}{\m}} \]
+    
+    \vspace{0.2cm}
+    \textbf{2. Calculamos la energía potencial elástica ($U_e$):} 
+    \[ U_e = \frac{1}{2}kx^2 = \frac{1}{2} \left( \SI{1000}{\N\per\m} \right)( \SI{0.049}{\m} )^2 = \mathbf{ \SI{1.2}{\J} } \]
+    
+    \begin{alertblock}{Conexión con la siguiente clase}
+        Si soltamos el resorte, esos $\mathbf{ \SI{1.2}{\J} }$ se transformarán en energía cinética y gravitacional para lanzar el bloque hacia arriba.
+    \end{alertblock}
+\end{frame}

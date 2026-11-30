@@ -1,0 +1,72 @@
+% !TeX root =../principal02.tex
+\graphicspath{ {temas/cinetica/imagenes/} } 
+\section{Ejemplos de aplicación}
+\parte{Ejemplos de aplicación}[\begin{itemize}
+    \item Por medio de ejercicios se observa cómo cambia la rapidez dependiendo del signo del Trabajo \end{itemize}]
+
+% *****************************
+\subsection{Ejemplo 1: Trabajo positivo}
+\begin{frame}{Ejemplo 1: Trabajo positivo ($W > 0$)}
+\begin{ejercicio}[Caso 1: Aceleración]
+Un carrito de \SI{4}{\kg} se mueve inicialmente a $v_0 = \SI{5}{\m\per\s}$ sobre una superficie sin fricción. Se le empuja hacia adelante realizando un trabajo neto de $W = +\SI{24}{\J}$. 
+
+¿Cuál es su rapidez final?
+\end{ejercicio}
+
+\textbf{Solución:}
+Calculamos la energía cinética inicial:
+\[ K_0 = \dfrac{1}{2} m v_0^2 = \dfrac{1}{2}(\SI{4}{\kg}) \left( \SI{5}{\m\per\s} \right)^2 = \SI{50}{\J}. \]
+
+Aplicamos el teorema del trabajo y la energía ($W = K - K_0$):
+\[ \SI{24}{\J} = K - \SI{50}{\J} \implies K = \SI{74}{\J}. \]
+Entonces
+\[ \dfrac{1}{2}m\, v^2 = \SI{74}{\J} \]
+\end{frame}
+
+% ------------------------
+\begin{frame}
+\[ \dfrac{1}{2}(\SI{4}{\kg})\, v^2 = \SI{74}{\J} \]
+Despejamos la rapidez final $v$:
+\[ v = \sqrt{\dfrac{2(\SI{74}{\J})}{\SI{4}{\kg}}} = \sqrt{37} \]
+\respuesta[box]{v = \mathbf{\SI{6.08}{\m\per\s}}.}
+
+\textit{Conclusión: Al ser $W > 0$, la rapidez aumentó de $\SI{4}{\m\per\s}$ a $\SI{6.08}{\m\per\s}$.}
+\end{frame}
+
+% *****************************
+\subsection{Ejemplo 2: Trabajo negativo}
+\begin{frame}{Ejemplo 2: Trabajo negativo ($W < 0$)}
+\begin{ejercicio}[Caso 2: Frenado por fricción]
+El mismo carrito de $\SI{4}{\kg}$, moviéndose también a $v_0 = \SI{5}{\m\per\s}$ ($K_0 = \SI{50}{\J}$), ahora se desliza en una zona rugosa. La fricción realiza un trabajo de $W = \SI{-24}{\J}$. 
+
+¿Cuál es su nueva rapidez?
+\end{ejercicio}
+
+\textbf{Solución:}
+Sustituimos en $W = K - K_0$:
+\[ -24\text{ J} = K - 32\text{ J} \implies K = 26\text{ J}. \]
+
+Calculamos la rapidez final:
+\[ v = \sqrt{ \dfrac{ 2(\SI{26}{\J}) }{\SI{4}{\kg}} } = \sqrt{13} \]
+\respuesta[box]{v = \mathbf{\SI{3.6}{\m\per\s}}.}
+
+\textit{Conclusión: Al ser $W < 0$, el sistema perdió energía y su rapidez bajó de $\SI{5}{\m\per\s}$ a $\SI{3.6}{\m\per\s}$.}
+\end{frame}
+
+% *****************************
+\subsection{Ejemplo 3: Trabajo nulo}
+\begin{frame}{Ejemplo 3: Trabajo nulo ($W = 0$)}
+\begin{ejercicio}[Caso 3: Movimiento a velocidad constante]
+Finalmente, el carrito de $\SI{4}{\kg}$ avanza de nuevo a $v_0 = \SI{5}{\m\per\s}$ ($K_0 = \SI{50}{\J}$). La fuerza normal y el peso actúan perpendicularmente al desplazamiento, por lo que $W_{\text{neto}} = \SI{0}{\J}$.
+
+¿Cuál es su nueva rapidez?
+\end{ejercicio}
+
+\textbf{Solución:}
+Aplicamos $W = K - K_0$:
+\[ \SI{0}{\J} = K - \SI{50}{\J} \implies K = \SI{50}{\J}. \]
+
+Por lo tanto, la rapidez final es:
+\[ v = \sqrt{\dfrac{2( \SI{50}{\J} )}{\SI{4}{\kg}}} = \mathbf{\SI{5}{\m\per\s}}. \]
+\respuesta{\text{Conclusión: Si no hay trabajo neto, no hay cambio en la energía cinética ni en la rapidez }(v = v_0).}
+\end{frame}

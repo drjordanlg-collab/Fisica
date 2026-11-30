@@ -1,0 +1,83 @@
+% !TeX root =../principal02.tex
+\graphicspath{ {temas/imagenes/} } 
+
+% *****************************
+\section{Definición de Trabajo}
+\parte{Definición de Trabajo}[\begin{itemize} \item Se define el Trabajo \item Las diferentes \emph{fórmulas} del trabajo y sus unidades \item se enuncian sus tres casos: positivo, negativo y neutro \end{itemize}]
+\begin{frame}{Definición de Trabajo Mecánico}
+
+Lo que hemos obtenido es una cantidad que mide el efecto de la fuerza en la dirección del movimiento a lo largo de una distancia. Esta cantidad se llama \emph{Trabajo} y conceptualmente representa:
+
+\begin{definicion}[Trabajo Mecánico]
+Es la cuantificación de qué tan efectiva es una fuerza para producir un desplazamiento en la dirección en que actúa.%
+\footnote{Definición co-desarrollada en colaboración didáctica con Google Gemini (2026).}
+\end{definicion}
+
+\vspace{2em}
+
+\begin{alertblock}{¡Ojo!}
+Una fuerza puede ser muy grande, pero si no produce un desplazamiento, el \textbf{Trabajo es cero}. El trabajo mide la acción y el desplazamiento, no el esfuerzo físico.
+\end{alertblock}
+
+\end{frame}
+
+% *****************************
+\subsection{Formulas del Trabajo Mecánico}
+\begin{frame}{Formulas del Trabajo Mecánico}
+
+\begin{columns}[c]
+    \begin{column}{0.6\textwidth}
+    \textbf{Con Fuerza constante}
+\begin{description}
+    \item[Escalar:] $W = F\cdot x \cos(\theta)$
+    \item[Vectorial] $W = \vec{F} \cdot \vec{x}$
+\end{description}
+
+\textbf{Con Fuerza variable}
+\begin{description}
+    \item[Escalar:] $W = \int F\cdot x \cos(\theta)$
+    \item[Vectorial] $W = \int \vec{F} \cdot d\vec{x}$
+\end{description}
+Donde $\theta$ es el ángulo entre el desplazamiento $\vec{x}$ y la Fuerza aplicada $\vec{F}$.
+
+$F \cos(\theta)$ es la Fuerza efectiva.
+    \end{column}
+
+    \begin{column}{0.3\textwidth}
+    \includegraphics[width=\linewidth]{trabajo-esquema.png}
+    \end{column}
+\end{columns}
+\end{frame}
+
+% *****************************
+\subsection{Unidades del Trabajo}
+\begin{frame}{Unidades del Trabajo}
+\textbf{En Sistema Internacional}
+
+\si{\N\cdot\m}=\si{\J}
+
+\textbf{En unidades inglesas}
+
+\SI{1}{\ft-\lb}  = \SI{1.35582}{\J}
+
+\end{frame}
+
+% *****************************
+\subsection{Los tres casos del Trabajo}
+\begin{frame}{Los tres casos del Trabajo}
+Dependiendo del ángulo entre el desplazamiento y la fuerza aplicada se tienen tres casos posibles:
+\begin{description}
+\item[Positivo:] Cuando $\ang{0}\le\theta<\ang{90}$
+
+Como la fuerza efectiva está en el mismo sentido del desplazamiento se observa un aumento de la velocidad del sistema, es como si la fuerza efectiva lo estuviera empujando.
+
+\item[Negativo:] Cuando $\ang{90}<\theta\le\ang{180}$
+
+Como la fuerza efectiva está en sentido contrario al desplazamiento se observa una disminución de la velocidad del sistema, es como si la fuerza efectiva lo estuviera deteniendo.
+
+\item[Cero:] Cuando $\theta=\ang{90}$
+
+Cuando la fuerza aplicada está a \ang{90} del desplazamiento sin cambiar su trayectoria el trabajo es nulo porque no altera al sistema.
+
+\end{description}
+\end{frame}

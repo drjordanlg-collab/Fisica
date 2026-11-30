@@ -1,0 +1,31 @@
+\begin{tikzpicture}[scale=0.5, >=Stealth,
+    resorte/.style={decorate, decoration={coil, aspect=0.4, segment length=4pt, amplitude=4pt}, thick}]
+    
+    % Línea vertical de referencia x = 0
+    \draw[dashed, red!70] (4.2, 0.3) -- (4.2, -3.3) node[below, font=\scriptsize] {Equilibrio ($x=0$)};
+
+    % --- 1. POSICIÓN DE EQUILIBRIO ---
+    \fill[pattern=north east lines, pattern color=gray!60] (0.8, 0.2) rectangle (1, -0.6);
+    \draw[thick] (1, 0.2) -- (1, -0.6) -- (6.5, -0.6);
+    \draw[resorte] (1, -0.2) -- (3.8, -0.2);
+    \draw[thick, fill=orange!30] (3.8, -0.6) rectangle (4.6, 0.2) node[midway, font=\small] {$m$};
+    \node[right, font=\scriptsize] at (6.6, -0.2) {Reposo ($x=0$)};
+
+    % --- 2. ESTIRADO (x > 0) ---
+    \fill[pattern=north east lines, pattern color=gray!60] (0.8, -1.1) rectangle (1, -1.9);
+    \draw[thick] (1, -1.1) -- (1, -1.9) -- (6.5, -1.9);
+    \draw[resorte, segment length=6.5pt] (1, -1.5) -- (5.1, -1.5);
+    \draw[thick, fill=orange!30] (5.1, -1.9) rectangle (5.9, -1.1) node[midway, font=\small] {$m$};
+    \draw[->, thick, blue] (4.2, -0.95) -- (5.5, -0.95) node[midway, above, font=\scriptsize] {$+x$};
+    \draw[->, very thick, red] (5.1, -1.5) -- (4.3, -1.5) node[above, font=\scriptsize] {$\vec{F}_e$};
+    \node[right, font=\scriptsize] at (6.6, -1.5) {Estirado ($U_e > 0$)};
+
+    % --- 3. COMPRIMIDO (x < 0) ---
+    \fill[pattern=north east lines, pattern color=gray!60] (0.8, -2.4) rectangle (1, -3.2);
+    \draw[thick] (1, -2.4) -- (1, -3.2) -- (6.5, -3.2);
+    \draw[resorte, segment length=2.2pt] (1, -2.8) -- (2.5, -2.8);
+    \draw[thick, fill=orange!30] (2.5, -3.2) rectangle (3.3, -2.4) node[midway, font=\small] {$m$};
+    \draw[->, thick, blue] (4.2, -2.25) -- (2.9, -2.25) node[midway, above, font=\scriptsize] {$-x$};
+    \draw[->, very thick, red] (3.3, -2.8) -- (4.1, -2.8) node[above, font=\scriptsize] {$\vec{F}_e$};
+    \node[right, font=\scriptsize] at (6.6, -2.8) {Comprimido ($U_e > 0$)};
+\end{tikzpicture}

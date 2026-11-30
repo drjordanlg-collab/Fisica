@@ -1,0 +1,64 @@
+% !TeX root =../../principal02.tex
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[>=stealth, scale=0.05] 
+    % El scale=0.15 ajusta las magnitudes de 50N y 20m a la página
+
+    % 1. Definición de puntos clave
+    \coordinate (O) at (0,0);
+    \coordinate (EjeX) at (25,0); 
+
+    % 2. Ejes Cartesianos de fondo (líneas tenues)
+    \draw[->, gray!80] (-30,0) -- (30,0) node[right] {$x$};
+    \draw[->, gray!80] (0,-10) -- (0,45) node[above] {$y$};
+
+    % 3. LÍNEA DE ACCIÓN (Prolongación del desplazamiento en ambas direcciones)
+    \draw[gray, dotted, thick] (10:-25) -- (10:55);
+
+    % 4. DIBUJO DE LA CAJA (Objeto)
+    % Dibujamos un rectángulo centrado en el origen pero rotado 10 grados
+    \draw[rotate=10, fill=blue!10, thick] (-3,-2) rectangle (3,2);
+    % Pequeño suelo inclinado de referencia debajo de la caja
+    \draw[rotate=10, gray, thin] (-5,-2) -- (5,-2);
+
+    % 5. Vector de Desplazamiento (d = 20m a 10°)
+    \draw[->, blue, very thick] (O) -- (10:20) coordinate (D) 
+        node[midway, above left] {$\vec{x}$};
+
+    % 6. Vector de Fuerza (F = 50N a 130°)
+    \draw[->, red, very thick] (O) -- (130:50) coordinate (F) 
+        node[midway, above right] {$\vec{F}$};
+
+    % 7. TRUCO DE PROYECCIÓN (Línea hacia la trayectoria y componente paralela)
+    % Calculamos la proyección ortogonal de F sobre la recta O-D
+    \coordinate (Proj) at ($(O)!(F)!(D)$);
+    
+    % Línea de proyección discontinua desde la punta de F hasta la línea de acción
+    \draw[orange!80!black, dashed, thick] (F) -- (Proj);
+    
+    % Vector de la componente de la fuerza sobre el desplazamiento (F_d)
+    \draw[->, orange!80!black, ultra thick, dashed] (O) -- (Proj) 
+        node[midway, below] {$\vec{F}_{efectiva}$};
+
+    % Simbolito de ángulo recto (90°) en la proyección
+    \draw[orange!80!black, thin] ($(Proj)!1.5cm!(F)$) -- ($(Proj)!1.5cm!(F)+(Proj)!1.5cm!(O)-(Proj)$) -- ($(Proj)!1.5cm!(O)$);
+
+    % 8. ARCOS DE ÁNGULOS (¡Aquí está el ajuste!)
+    % Ángulo del Desplazamiento desde el eje X (10°)
+    \pic [draw, "$\alpha = 10^\circ$", angle eccentricity=1.8, angle radius=1.2cm] 
+        {angle = EjeX--O--D};
+        
+    % ÁNGULO ENTRE AMBOS VECTORES (120°)
+    % Invertimos el orden a F--O--D para obligar a TikZ a trazar el arco interno corto.
+    % Usamos un color llamativo y aumentamos el radio (angle radius) para que no se encime.
+    % Dibuja un arco con flechas en ambos extremos desde los 10° hasta los 130° con radio de 7 unidades
+\draw[<->, red!80!black, thick] (10:7) arc (10:130:7);
+\node[red!80!black] at (70:9.5) {$\theta = 120^\circ$};
+
+    % 9. Etiquetas finales en las puntas de las flechas
+    \node[blue, right] at (D) {$(20\text{ m}, 10^\circ)$};
+    \node[red, above right] at (F) {$(50\text{ N}, 130^\circ)$};
+
+\end{tikzpicture}
+\end{figure}

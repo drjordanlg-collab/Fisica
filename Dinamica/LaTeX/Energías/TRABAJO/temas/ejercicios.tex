@@ -1,0 +1,146 @@
+% !TeX root =../principal02.tex
+\graphicspath{ {temas/imagenes/} } 
+\section{Ejercicios}
+\parte{Ejercicios}[\begin{itemize} \item Por medio de ejercicios exploraremos cómo es el signo del Trabajo dependiendo del sentido de la Fuerza efectiva con respecto al desplazamiento \end{itemize}]
+% *****************************
+\begin{frame}{Ejercicio de Trabajo positivo}
+\begin{ejercicio}[Trabajo positivo]
+Encuentre el trabajo generado por una fuerza $\vec{F} = (\SI{50}{\N}, \ang{70})$ sobre una trayectoria de $\vec{x} = (\SI{20}{\m}, \ang{10})$.
+\end{ejercicio}
+
+\pause
+
+\begin{columns}[c]
+    \begin{column}{0.5\textwidth}
+    \input{temas/imagenes/trabajo-positivo}
+    \end{column}
+    
+    \begin{column}{0.4\textwidth}
+El ángulo entre el vector de fuerza $\vec{F}$ y el desplazamiento $\vec{x}$ es $\theta = \ang{70}-\ang{10}=\ang{60}$
+
+\[ 
+\begin{aligned}
+W  &=F\cdot x \cos(\theta) \\
+     &= (\SI{50}{\N})(\SI{20}{\m}) \cos(\ang{60})
+\end{aligned}
+\]
+\textcolor{red}{$W=\SI{500}{\J}$}
+\end{column}
+\end{columns}
+\end{frame}
+
+% *****************************
+\begin{frame}{Ejercicio de Trabajo negativo}
+\begin{ejercicio}[Trabajo negativo]
+Encuentre el trabajo generado por una fuerza $\vec{F} = (\SI{50}{\N}, \ang{130})$ sobre una trayectoria de $\vec{x} = (\SI{20}{\m}, \ang{10})$.
+\end{ejercicio}
+
+\pause
+\begin{columns}[c]
+    \begin{column}{0.5\textwidth}
+    \input{temas/imagenes/trabajo-negativo}
+    \end{column}
+    
+    \begin{column}{0.4\textwidth}
+El ángulo entre el vector de fuerza $\vec{F}$ y el desplazamiento $\vec{x}$ es $\theta = \ang{130}-\ang{10}=\ang{120}$
+\[ 
+\begin{aligned}
+W  &=F\cdot x \cos(\theta) \\
+     &= (\SI{50}{\N})(\SI{20}{\m}) \cos(\ang{120})
+\end{aligned}
+\]
+\textcolor{red}{$W=-\SI{500}{\J}$}
+
+Más adelante veremos el caso de la fricción.
+    \end{column}
+\end{columns}
+
+\end{frame}
+
+% *****************************
+\begin{frame}{Ejercicio de Trabajo nulo}
+\begin{ejercicio}[Trabajo nulo]
+Encuentre el trabajo generado por una fuerza $\vec{F} = (\SI{50}{\N}, \ang{100})$ sobre una trayectoria de $\vec{x} = (\SI{20}{\m}, \ang{10})$.
+\end{ejercicio}
+
+\pause
+\begin{columns}[c]
+    \begin{column}{0.5\textwidth}
+    \input{temas/imagenes/trabajo-nulo}
+    \end{column}
+    
+    \begin{column}{0.4\textwidth}
+El ángulo entre el vector de fuerza $\vec{F}$ y el desplazamiento $\vec{x}$ es $\theta = \ang{100}-\ang{10}=\ang{90}$
+\[ 
+\begin{aligned}
+W  &=F\cdot x \cos(\theta) \\
+     &= (\SI{50}{\N})(\SI{20}{\m}) \cos(\ang{90})
+\end{aligned}
+\]
+\textcolor{red}{$W=\SI{0}{\J}$}
+
+Cuando el trabajo es nulo la trayectoria del sistema no cambia. Es como si la fuerza no existiera.
+\end{column}
+\end{columns}
+\end{frame}
+
+% *****************************
+\begin{frame}{¿Qué pasa si consideramos la fricción?}
+    \begin{columns}
+        % Columna izquierda: Explicación pedagógica
+        \begin{column}{0.55\textwidth}
+            \raggedright
+            En el mundo real, las superficies no son perfectamente lisas. 
+            La \textbf{fuerza de fricción cinética} ($\vec{f}_k$) es el ejemplo más común y cotidiano de \textbf{Trabajo negativo}.
+            
+            \vspace{0.4cm}
+            \begin{alertblock}{Características clave:}
+                \begin{itemize}
+                    \item \textbf{Siempre se opone} a la dirección del desplazamiento ($\vec{x}$).
+                    \item El ángulo entre la fricción y el movimiento es exactamente \textbf{$\theta = 180^\circ$}.
+                    \item Como $\cos(180^\circ) = -1$, su trabajo siempre resta energía mecánica al sistema:
+                    \[ W_{\text{fricción}} = -f_k \cdot x \]
+                \end{itemize}
+            \end{alertblock}
+        \end{column}
+        
+        % Columna derecha: Esquema en TikZ homogéneo
+        \begin{column}{0.45\textwidth}
+            \centering
+            \begin{tikzpicture}[>=stealth, scale=0.05]
+                % Puntos clave
+                \coordinate (O) at (0,0);
+                \coordinate (EjeX) at (25,0);
+
+                % Ejes tenues de fondo
+                \draw[->, gray!40, dashed] (-30,0) -- (35,0) node[right] {$x$};
+                \draw[->, gray!40, dashed] (0,-10) -- (0,25) node[above] {$y$};
+
+                % Línea de acción
+                \draw[gray, dotted, thick] (-25,0) -- (45,0);
+
+                % Dibujo de la caja (Objeto plano sobre el suelo)
+                \draw[fill=blue!10, thick] (-4,0) rectangle (4,6);
+                % Suelo de referencia
+                \draw[gray, thin] (-15,0) -- (30,0);
+
+                % Vector de Desplazamiento (A lo largo de X, 20 unidades)
+                \draw[->, blue, very thick] (O) -- (20,0) coordinate (X)
+                    node[midway, above] {$\vec{x}$};
+
+                % Vector de Fricción (Sentido contrario, 15 unidades)
+                % Desplazado sutilmente hacia abajo en y=-1 para que no se encime con el eje
+                \draw[->, red!80!black, very thick] (0,-1) -- (-15,-1) coordinate (Fk)
+                    node[midway, below] {$\vec{f}_k$};
+
+                % Arco del Ángulo Llano (180°)
+                \draw[<->, red!80!black, thick] (0:10) arc (0:180:10);
+                \node[red!80!black] at (90:14) {$\theta = 180^\circ$};
+
+                % Etiquetas en las puntas
+                \node[blue, right] at (X) {Movimiento};
+                \node[red!80!black, left] at (-15,-1) {Fricción};
+            \end{tikzpicture}
+        \end{column}
+    \end{columns}
+\end{frame}

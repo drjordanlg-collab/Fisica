@@ -1,0 +1,131 @@
+% !TeX root =../../Energia_potencial.tex
+\graphicspath{ {temas/potencial/imagenes/} } 
+\section{Obtención}
+\parte{Obtención}[\begin{itemize}
+    \item A partir de la definición de Trabajo obtenemos el potencial gravitacional y el elástico. \end{itemize}]
+
+% *****************************
+\begin{frame}{Obtención de la energía potencial para fuerzas específicas}
+Analizaremos los dos tipos más comunes en mecánica clásica:
+\begin{itemize}
+    \item \textbf{Energía potencial gravitacional ($U_g$):} Asociada a la altura de un objeto respecto a un nivel de referencia.
+    \item \textbf{Energía potencial elástica ($U_e$):} Asociada a la deformación (estiramiento o compresión) de un resorte.
+\end{itemize}
+\end{frame}
+
+
+% *****************************
+\subsection{Energía potencial gravitacional}
+\begin{frame}{Obtención de la energía potencial gravitacional}
+\begin{columns}[c]
+    \begin{column}{0.58\textwidth}
+    El peso de un objeto es $\vec{w}=\vec{F}_g=m\, \vec{g}$ dirigido a lo largo del eje vertical hacia abajo, supongamos que lo intentamos mover a velocidad constante de una altura $h_0$ hasta una altura mayor $h_f$, entonces el cambio de energía potencial es
+ \[ 
+ \begin{align}
+    \Delta U_g &= -\int_{h_0}^{h_f} mg\, dy \cos{\ang{180}} \\
+             &= \int_{h_0}^{h_f} mg\, dy \\
+             &= mg\, h_f - mg\, h_0
+ \end{align}
+ \]
+ Entonces la energía potencial gravitacional es \respuesta{U_g=mg\, h}
+    \end{column}
+    \begin{column}{0.4\textwidth}
+     \input{temas/potencial/imagenes/obtencion-potencial_gravitatoria}
+    \end{column}
+\end{columns}
+\end{frame}
+
+% ------------------------------
+\begin{frame}
+\begin{itemize}
+    \item \textbf{Si el objeto sube ($h_f > h_0$):} La gravedad hace trabajo negativo ($W_g < 0$) y la energía potencial aumenta ($\Delta U_g > 0$).
+    \item \textbf{Si el objeto baja ($h_f < h_0$):} La gravedad hace trabajo positivo ($W_g > 0$) y la energía potencial disminuye ($\Delta U_g < 0$).
+\end{itemize}
+\end{frame}
+
+% *****************************
+\subsection{Energía potencial elástica}
+\begin{frame}{Obtención de la energía potencial elástica}
+\begin{columns}[c]
+    \begin{column}{0.58\textwidth}
+    Tomemos un resorte horizontal de masa despreciable, con constante elástica $k$ atado a un bloque de masa $m$.
+    
+    Por ley de Hooke $F_e = -kx$
+ \[ 
+ \begin{align}
+    \Delta U_e &= -\int_{x_0}^{x_f} k x\, dx \cos{\ang{180}} \\
+             &= k \int_{x_0}^{x_f} x\, dx \\
+             &= \dfrac{1}{2}k\, x_f^2 - \dfrac{1}{2} k\, x_0^2
+ \end{align}
+ \]
+ Entonces la energía potencial elástica es
+ 
+ \respuesta{U_e=\dfrac{1}{2}k\, x^2}
+    \end{column}
+    \begin{column}{0.4\textwidth}
+     \input{temas/potencial/imagenes/obtencion-potencial_elastica}
+     \begin{itemize}
+         \item La energía potencial elástica siempre es positiva o nula.
+     \end{itemize}
+    \end{column}
+\end{columns}
+\end{frame}
+
+
+
+
+% ************************************
+\subsection{Comparación Gráfica de la Energía Potencial}
+\begin{frame}{Comparación Gráfica de la Energía Potencial}
+    \begin{columns}
+        % COLUMNA IZQUIERDA: GRAVITACIONAL
+        \begin{column}{0.48\textwidth}
+            \centering
+            \textbf{Gravitacional ($U_g = mgh$)}
+            \vspace{0.2cm}
+            
+            \begin{tikzpicture}[scale=0.85]
+                % Ejes
+                \draw[->, thick] (-0.3,0) -- (3.8,0) node[right] {\small $h$};
+                \draw[->, thick] (0,-1.5) -- (0,3) node[above] {\small $U_g$};
+                % Línea recta (pendiente mg)
+                \draw[very thick, blue] (-0.8,-1.1) -- (3.2,2.6);
+                % Punto de referencia
+                \fill[red] (0,0) circle (2pt) node[below right, black] {\tiny Ref ($h=0$)};
+                % Etiquetas
+                \node[blue, rotate=42] at (1.8,1.9) {\footnotesize Pendiente $= mg$};
+            \end{tikzpicture}
+            
+            \vspace{0.2cm}
+            \begin{block}{\footnotesize Comportamiento Lineal}
+                \footnotesize Puede ser negativa si el objeto baja del nivel de referencia ($h < 0$).
+            \end{block}
+        \end{column}
+        
+        % COLUMNA DERECHA: ELÁSTICA
+        \begin{column}{0.48\textwidth}
+            \centering
+            \textbf{Elástica ($U_e = \frac{1}{2}kx^2$)}
+            \vspace{0.2cm}
+            
+            \begin{tikzpicture}[scale=0.85]
+                % Ejes
+                \draw[->, thick] (-2.2,0) -- (2.2,0) node[right] {\small $x$};
+                \draw[->, thick] (0,-0.3) -- (0,3) node[above] {\small $U_e$};
+                % Parábola
+                \draw[very thick, orange!90!black, domain=-1.6:1.6, samples=50] plot (\x, {\x*\x});
+                % Vértice
+                \fill[red] (0,0) circle (2pt) node[below, black] {\tiny Equilibrio};
+                % Etiquetas
+                \node at (-1.1,-0.4) {\tiny Compresión};
+                \node at (1.1,-0.4) {\tiny Estiramiento};
+            \end{tikzpicture}
+            
+            \vspace{0.2cm}
+            \begin{block}{\footnotesize Comportamiento Parabólico}
+                \footnotesize Siempre es positiva o cero ($U_e \ge 0$), sin importar el signo de $x$.
+            \end{block}
+        \end{column}
+    \end{columns}
+\end{frame}
+

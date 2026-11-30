@@ -1,0 +1,94 @@
+**DEPARTAMENTO DE CIENCIAS BÁSICAS E INGENIERÍA**
+
+**Proyecto Experimental: Análisis Físico de Máquinas de Asedio**
+
+| Objetivo del ProyectoDiseñar, construir, calibrar y analizar el comportamiento físico de un dispositivo lanzador (catapulta, ballesta o trabuquete) aplicando los principios de la mecánica clásica, contrastando un modelo matemático teórico frente a datos experimentales obtenidos en competencia. |
+| :---- |
+
+Aquí se explica qué es lo que tienes que rellenar en la Hoja de Respuestas
+
+# **I. Introducción (15%)**  
+
+Responde brevemente cada pregunta con tus propias palabras y seguidamente debes poner la referencia.
+
+1. ¿Qué son las armas de asedio? (también poner aquí la referencia).  
+2. ¿Qué problemas de ingeniería se resolvieron históricamente? (también poner aquí la referencia).  
+3. Identificar al menos tres aportaciones a la ingeniería derivadas de estos mecanismos. (ej. almacenamiento de energía elástica, palancas de ventaja mecánica, sistemas de trinquete y liberación). (también poner aquí la referencia).  
+4. Aplicaciones modernas: Explicar dos tecnologías actuales que operen bajo los mismos principios físicos (ej. catapultas electromagnéticas EMALS en portaaviones, sistemas de lanzamiento aeroespacial o mecanismos de eyección).  (también poner aquí la referencia).
+
+# **II. Modelado Físico y Matemático (35%)**
+
+Trabajo y Energía:   
+Calcular la energía potencial almacenada antes del disparo (elástica Ue \= ½kx² o gravitacional Ug \= mgh) o ambas.  
+Estimar la velocidad teórica de salida del proyectil mediante conservación de la energía.  
+Cinemática (Tiro Parabólico): A partir de la velocidad inicial estimada y el ángulo de lanzamiento, determinar analíticamente el alcance máximo teórico (xmax), la altura máxima (ymax) y el tiempo de vuelo (t).
+
+Debes usar editor de ecuaciones
+
+# **III. Ingeniería de Diseño y Calibración (25%)**
+
+**Selección del diseño:** Justificación técnica del mecanismo elegido (catapulta de torsión, tensión, contrapeso o ballesta) y de los materiales estructurales.  
+**Planos y diagramas:** Esquema técnico acotado con dimensiones reales (en metros), Diagrama de Cuerpo Libre (DCL) en el instante previo al disparo y evidencia fotográfica de la construcción.  
+**Bitácora de fallos e iteración:** Tabla descriptiva de los problemas mecánicos o estructurales detectados durante las pruebas y las soluciones aplicadas.  
+**Curva de calibración experimental:** Tabla de datos y gráfica de dispersión (mínimo 5 puntos) que relacione una variable de control (ej. ángulo de tensión o elongación del elástico) con la distancia horizontal alcanzada.
+
+# **IV. Resultados de Competencia y Análisis de Error (25%)**
+
+## **Pruebas de alcance máximo.**
+
+Por cada objeto realiza mínimo tres pruebas para rellenar la tabla.
+
+La rapidez de salida puede ser la que calculaste en el punto II.
+
+El alcance experimental (xe) es qué tan lejos llegó realmente.
+
+El alcance teórico (xmax) es qué tan lejos llega según la teoría del punto II
+
+El error porcentual es la comparación entre ambas
+
+e \=100 $\frac{\left|{{x}_{max}-{x}_{e}}\right|}{{x}_{e}}$
+
+Subirán un vídeo corto entre 20 y 60 seg, pondrán el enlace
+
+| Objeto 1  |  |  |  |  |
+| ----- | ----- | ----- | ----- | ----- |
+| **ángulo** | **rapidez de salida (m/s)** | **alcance experimental (m)** | **alcance teórico (m)** | **error porcentual (%)** |
+|  |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
+| Enlace  a vídeo:  |  |  |  |  |
+
+| Objeto 2  |  |  |  |  |
+| ----- | ----- | ----- | ----- | ----- |
+| **ángulo** | **rapidez de salida (m/s)** | **alcance experimental (m)** | **alcance teórico (m)** | **error porcentual (%)** |
+|  |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
+| Enlace  a vídeo:  |  |  |  |  |
+
+| Objeto 3  |  |  |  |  |
+| ----- | ----- | ----- | ----- | ----- |
+| **ángulo** | **rapidez de salida (m/s)** | **alcance experimental (m)** | **alcance teórico (m)** | **error porcentual (%)** |
+|  |  |  |  |  |
+|  |  |  |  |  |
+|  |  |  |  |  |
+| Enlace  a vídeo:  |  |  |  |  |
+
+¿Cómo mejorar el diseño para tener un alcance mayor?
+
+## **Pruebas de precisión.**
+
+* ¿Dió al blanco?  
+* ¿Cómo calibraste la máquina?  
+* ¿Como mejorar el diseño para tener una mejor precisión?  
+* Enlace al vídeo:
+
+**3\. Rúbrica de Evaluación**
+
+| Criterio (Peso) | Excelente (100%) | Satisfactorio (80%) | Insuficiente (≤ 50%) |
+| ----- | ----- | ----- | ----- |
+| **Introducción y Contexto (15%)** | Síntesis clara, fuentes confiables y conexión precisa con aplicaciones actuales de ingeniería. | Responde las preguntas guía, pero con enfoque meramente histórico o descriptivo. | Información copiada sin análisis, desordenada u omite las aplicaciones modernas. |
+| **Diseño y Calibración (25%)** | Planos acotados en SI, DCL correcto, bitácora detallada y gráfica de calibración funcional. | Incluye fotografías y medidas básicas, pero la calibración tiene pocos datos o carece de gráfica. | Solo presenta fotografías; sin planos, sin DCL ni registro de pruebas previas. |
+| **Modelado Físico (35%)** | Ecuaciones correctas según su nivel (Física o Dinámica), unidades consistentes y desarrollo paso a paso. | Cálculos mayormente correctos, pero con errores menores de unidades o despejes algebraicos. | Fórmulas mal aplicadas, sin sustento matemático o incoherentes con el prototipo físico. |
+| **Resultados y Error (25%)** | Calcula el % de error, analiza pérdidas de energía con rigor y propone mejoras técnicas viables. | Reporta los resultados de la competencia, pero explica las discrepancias de forma superficial. | Solo indica el lugar obtenido sin análisis físico de las causas de error o falla. |
+

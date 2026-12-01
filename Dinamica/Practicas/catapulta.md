@@ -53,18 +53,18 @@ Debes usar editor de ecuaciones
 
 
 ### Pruebas de alcance máximo.
-<div class="indicaciones">
+<span class="indicaciones">* Por cada objeto realiza mínimo tres pruebas para rellenar la tabla.</span>
 
-<ul>
-<li>Por cada objeto realiza mínimo tres pruebas para rellenar la tabla.</li>
-<li>La rapidez de salida puede ser la que calculaste en el punto II.</li>
-<li>El alcance experimental (xe) es qué tan lejos llegó realmente.</li>
-<li>El alcance teórico (xmax) es qué tan lejos llega según la teoría del punto II</li>
-<li>El error porcentual es la comparación entre ambas</li>
-<li>$$e=100 \dfrac{| x_e - x_{max} |}{x_e}$$
-<li>Subirán un vídeo corto entre 20 y 60 seg, pondrán el enlace</li>
-</ul>
-</div>
+  <span class="indicaciones">* La rapidez de salida puede ser la que calculaste en el punto II.</span>
+
+<span class="indicaciones">* El alcance experimental (xe) es qué tan lejos llegó realmente.</span>
+
+<span class="indicaciones">* El alcance teórico (xmax) es qué tan lejos llega según la teoría del punto II</span>
+
+<span class="indicaciones">* El error porcentual es la comparación entre ambas
+$$e=100 \dfrac{| x_e - x_{max} |}{x_e}$$</span>
+
+<span class="indicaciones">* Subirán un vídeo corto entre 20 y 60 seg, pondrán el enlace</span>
 
 | Objeto 1     |  |
 | - | - |

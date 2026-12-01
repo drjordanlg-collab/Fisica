@@ -71,9 +71,9 @@ Debes usar editor de ecuaciones
 
 <span class="indicaciones">* El error porcentual es la comparación entre ambas</span>
 
-\[
+\\[
 e = 100 \frac{\lvert x_e - x_{max} \rvert}{x_e}
-\]
+\\]
 
 V01
 

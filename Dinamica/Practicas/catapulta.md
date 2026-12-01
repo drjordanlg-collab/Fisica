@@ -14,9 +14,9 @@ Aquí se explica qué es lo que tienes que rellenar en la Hoja de Respuestas
 
 Responde brevemente cada pregunta con tus propias palabras y seguidamente debes poner la referencia.
 
-1. ¿Qué son las armas de asedio? (también poner aquí la referencia).
+1. ¿Qué son las armas de asedio? <span class="indicaciones">(también poner aquí la referencia)</span>.
 
-2. ¿Qué problemas de ingeniería se resolvieron históricamente? (también poner aquí la referencia).
+2. ¿Qué problemas de ingeniería se resolvieron históricamente? <span class="indicaciones">(también poner aquí la referencia)</span>.
 
 3. Identificar al menos tres aportaciones a la ingeniería derivadas de estos mecanismos. (ej. almacenamiento de energía elástica, palancas de ventaja mecánica, sistemas de trinquete y liberación). (también poner aquí la referencia).
 

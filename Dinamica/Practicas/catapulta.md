@@ -81,26 +81,30 @@ $$e = 100 \frac{\lvert x_e - x_{max} \rvert}{x_e}$$
 
 **Enlace  a vídeo:**
 
+<hr>
 
+**Objeto 2:** <span class="indicaciones">El nombre del objeto que lanzan</span>
 
+| **Ángulo** | **Rapidez de salida (m/s)** | **Alcance experimental ($x_e$ - m)** | **Alcance teórico ($x_{max}$ - m)** | **Error porcentual (%)** |
+| :-: | :-: | :-: | :-: | :-: |
+| | | | | |
+| | | | | |
+| | | | | |
 
-| Objeto 2     |  |
-| - | - |
-| **ángulo** | **rapidez de salida** **(m/s)** | **alcance experimental** **(m)** | **alcance teórico** **(m)** | **error porcentual** **(%)** |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-| Enlace  a vídeo:  |
+**Enlace  a vídeo:**
 
+<hr>
 
+**Objeto 3:** <span class="indicaciones">El nombre del objeto que lanzan</span>
 
-| Objeto 3     |  |
-| - | - |
-| **ángulo** | **rapidez de salida** **(m/s)** | **alcance experimental** **(m)** | **alcance teórico** **(m)** | **error porcentual** **(%)** |
-|  |  |  |  |  |
-|  |  |  |  |  |
-|  |  |  |  |  |
-| Enlace  a vídeo:  |
+| **Ángulo** | **Rapidez de salida (m/s)** | **Alcance experimental ($x_e$ - m)** | **Alcance teórico ($x_{max}$ - m)** | **Error porcentual (%)** |
+| :-: | :-: | :-: | :-: | :-: |
+| | | | | |
+| | | | | |
+| | | | | |
+
+**Enlace  a vídeo:**
+
 
 
 ¿Cómo mejorar el diseño para tener un alcance mayor?

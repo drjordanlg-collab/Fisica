@@ -3,13 +3,6 @@ layout: default
 title: "Proyecto Experimental: Análisis Físico de Máquinas de Asedio"
 ---
 
-<script>
-window.MathJax = {
-  tex: { inlineMath: [['$', '$'], ['\\(', '\\)']], displayMath: [['$$', '$$'], ['\\[', '\\]']] }
-};
-</script>
-<script id="MathJax-script" async src="https://jsdelivr.net"></script>
-
 # Proyecto Experimental: Análisis Físico de Máquinas de Asedio
 
 
@@ -75,7 +68,7 @@ Debes usar editor de ecuaciones
 e = 100 \frac{\lvert x_e - x_{max} \rvert}{x_e}
 \\]
 
-V01
+V02
 
 <span class="indicaciones">* Subirán un vídeo corto entre 20 y 60 seg, pondrán el enlace</span>
 

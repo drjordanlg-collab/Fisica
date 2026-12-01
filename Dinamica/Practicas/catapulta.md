@@ -61,8 +61,9 @@ Debes usar editor de ecuaciones
 
 <span class="indicaciones">* El alcance teórico (xmax) es qué tan lejos llega según la teoría del punto II</span>
 
-<span class="indicaciones">* El error porcentual es la comparación entre ambas
-$$e=100 \dfrac{| x_e - x_{max} |}{x_e}$$</span>
+<span class="indicaciones">* El error porcentual es la comparación entre ambas</span>
+
+$$e=100 \dfrac{| x_e - x_{max} |}{x_e}$$
 
 <span class="indicaciones">* Subirán un vídeo corto entre 20 y 60 seg, pondrán el enlace</span>
 

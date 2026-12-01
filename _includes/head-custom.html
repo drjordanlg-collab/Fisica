@@ -4,3 +4,24 @@ window.MathJax = {
 };
 </script>
 <script async src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-chtml.min.js"></script>
+
+<style>
+  /* 1. Centrar todo el contenedor de la práctica */
+  .container-lg, .markdown-body {
+    max-width: 900px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    padding: 20px 30px !important;
+  }
+
+  /* 2. Cambiar el enlace azul de "Fisica" para que combine con tu paleta */
+  h1 a, .markdown-body h1 a {
+    color: #f39c12 !important; /* Mismo tono dorado/naranja de tu título */
+    text-decoration: none !important;
+  }
+
+  h1 a:hover, .markdown-body h1 a:hover {
+    color: #ffffff !important; /* Blanco al pasar el mouse */
+    text-decoration: underline !important;
+  }
+</style>

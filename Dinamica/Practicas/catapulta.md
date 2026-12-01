@@ -2,6 +2,10 @@
 layout: default
 title: "Proyecto Experimental: Análisis Físico de Máquinas de Asedio"
 ---
+
+<script src="https://polyfill.io"></script>
+<script id="MathJax-script" async src="https://jsdelivr.net"></script>
+
 # Proyecto Experimental: Análisis Físico de Máquinas de Asedio
 
 
@@ -63,7 +67,9 @@ Debes usar editor de ecuaciones
 
 <span class="indicaciones">* El error porcentual es la comparación entre ambas</span>
 
-$$e=100 \dfrac{| x_e - x_{max} |}{x_e}$$
+$$
+e=100 \dfrac{| x_e - x_{max} |}{x_e}
+$$
 
 <span class="indicaciones">* Subirán un vídeo corto entre 20 y 60 seg, pondrán el enlace</span>
 

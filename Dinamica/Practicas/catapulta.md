@@ -120,7 +120,7 @@ $$e = 100 \frac{\lvert x_e - x_{max} \rvert}{x_e}$$
 - Enlace al vídeo:
 
 
-**3. Rúbrica de Evaluación**
+## Rúbrica de Evaluación
 
 | **Criterio (Peso)** | **Excelente (100%)** | **Satisfactorio (80%)** | **Insuficiente (≤ 50%)** |
 | :-: | :-: | :-: | :-: |

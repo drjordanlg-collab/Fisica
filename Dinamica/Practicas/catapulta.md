@@ -71,7 +71,8 @@ $$e = 100 \frac{\lvert x_e - x_{max} \rvert}{x_e}$$
 
 <span class="indicaciones">* Subirán un vídeo corto entre 20 y 60 seg, pondrán el enlace</span>
 
-**Objeto 1:** <span class="indicaciones">* El nombre del objeto que lanzan</span>
+**Objeto 1:** <span class="indicaciones">El nombre del objeto que lanzan</span>
+
 | **Ángulo** | **Rapidez de salida (m/s)** | **Alcance experimental ($x_e$ - m)** | **Alcance teórico ($x_{max}$ - m)** | **Error porcentual (%)** |
 | :-: | :-: | :-: | :-: | :-: |
 | | | | | |

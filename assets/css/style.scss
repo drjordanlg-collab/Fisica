@@ -33,13 +33,17 @@ body {
 }
 
 /* Título principal (para páginas y entradas) */
+h1,
 section h1,
+main h1,
+.main-content h1,
+.markdown-body h1,
 .blog-post h1 {
   font-family: 'Ubuntu', sans-serif;
   font-weight: 700;
   font-size: 1.9rem;
-  color: $blanco;
-  background-color: $carbon;
+  color: $blanco !important;
+  background-color: $carbon !important;
   padding: 16px 24px;
   border-radius: 0;
   border-left: 6px solid $ambar;

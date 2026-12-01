@@ -3,9 +3,12 @@ layout: default
 title: "Proyecto Experimental: Análisis Físico de Máquinas de Asedio"
 ---
 
-<link rel="stylesheet" href="https://jsdelivr.net">
-<script defer src="https://jsdelivr.net"></script>
-<script defer src="https://jsdelivr.net" onload="renderMathInElement(document.body);"></script>
+<script>
+window.MathJax = {
+  tex: { inlineMath: [['$', '$'], ['\\(', '\\)']], displayMath: [['$$', '$$'], ['\\[', '\\]']] }
+};
+</script>
+<script id="MathJax-script" async src="https://jsdelivr.net"></script>
 
 # Proyecto Experimental: Análisis Físico de Máquinas de Asedio
 
@@ -68,7 +71,11 @@ Debes usar editor de ecuaciones
 
 <span class="indicaciones">* El error porcentual es la comparación entre ambas</span>
 
-$$e = 100 \frac{\lvert x_e - x_{max} \rvert}{x_e}$$
+\[
+e = 100 \frac{\lvert x_e - x_{max} \rvert}{x_e}
+\]
+
+V01
 
 <span class="indicaciones">* Subirán un vídeo corto entre 20 y 60 seg, pondrán el enlace</span>
 

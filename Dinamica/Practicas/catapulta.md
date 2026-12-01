@@ -7,7 +7,7 @@ title: "Proyecto Experimental: Análisis Físico de Máquinas de Asedio"
 
 
 ## Objetivo del Proyecto  
-| Diseñar, construir, calibrar y analizar el comportamiento físico de un dispositivo lanzador (catapulta, ballesta o trabuquete) aplicando los principios de la mecánica clásica, contrastando un modelo matemático teórico frente a datos experimentales obtenidos en competencia. |
+Diseñar, construir, calibrar y analizar el comportamiento físico de un dispositivo lanzador (catapulta, ballesta o trabuquete) aplicando los principios de la mecánica clásica, contrastando un modelo matemático teórico frente a datos experimentales obtenidos en competencia.
 
 Aquí se explica qué es lo que tienes que rellenar en la Hoja de Respuestas
 

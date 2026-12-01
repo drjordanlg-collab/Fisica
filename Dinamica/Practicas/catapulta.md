@@ -77,6 +77,7 @@ $$e = 100 \frac{\lvert x_e - x_{max} \rvert}{x_e}$$
 | | | | | |
 | | | | | |
 | | | | | |
+
 **Enlace  a vídeo:**
 
 

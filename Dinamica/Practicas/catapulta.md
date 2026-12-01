@@ -109,7 +109,7 @@ $$e = 100 \frac{\lvert x_e - x_{max} \rvert}{x_e}$$
 
 ¿Cómo mejorar el diseño para tener un alcance mayor?
 
-## Pruebas de precisión.
+## V. Pruebas de precisión.
 
 - ¿Dió al blanco?
 

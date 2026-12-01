@@ -1,19 +1,17 @@
 ---
 layout: default
 ---
-**DEPARTAMENTO DE CIENCIAS BÁSICAS E INGENIERÍA**
-
-**Proyecto Experimental: Análisis Físico de Máquinas de Asedio**
+# Proyecto Experimental: Análisis Físico de Máquinas de Asedio
 
 
-| **Objetivo del Proyecto  
-**Diseñar, construir, calibrar y analizar el comportamiento físico de un dispositivo lanzador (catapulta, ballesta o trabuquete) aplicando los principios de la mecánica clásica, contrastando un modelo matemático teórico frente a datos experimentales obtenidos en competencia. |
+## | Objetivo del Proyecto  
+Diseñar, construir, calibrar y analizar el comportamiento físico de un dispositivo lanzador (catapulta, ballesta o trabuquete) aplicando los principios de la mecánica clásica, contrastando un modelo matemático teórico frente a datos experimentales obtenidos en competencia. |
 | - |
 
 
 Aquí se explica qué es lo que tienes que rellenar en la Hoja de Respuestas
 
-# I. Introducción (15%)  
+## I. Introducción (15%)  
 
 Responde brevemente cada pregunta con tus propias palabras y seguidamente debes poner la referencia.
 
@@ -26,7 +24,7 @@ Responde brevemente cada pregunta con tus propias palabras y seguidamente debes 
 4. Aplicaciones modernas: Explicar dos tecnologías actuales que operen bajo los mismos principios físicos (ej. catapultas electromagnéticas EMALS en portaaviones, sistemas de lanzamiento aeroespacial o mecanismos de eyección).  (también poner aquí la referencia).
 
 
-# II. Modelado Físico y Matemático (35%)
+## II. Modelado Físico y Matemático (35%)
 
 Trabajo y Energía: 
 
@@ -39,7 +37,7 @@ Cinemática (Tiro Parabólico): A partir de la velocidad inicial estimada y el �
 
 Debes usar editor de ecuaciones
 
-# III. Ingeniería de Diseño y Calibración (25%)
+## III. Ingeniería de Diseño y Calibración (25%)
 
 **Selección del diseño:** Justificación técnica del mecanismo elegido (catapulta de torsión, tensión, contrapeso o ballesta) y de los materiales estructurales.
 
@@ -50,10 +48,10 @@ Debes usar editor de ecuaciones
 **Curva de calibración experimental:** Tabla de datos y gráfica de dispersión (mínimo 5 puntos) que relacione una variable de control (ej. ángulo de tensión o elongación del elástico) con la distancia horizontal alcanzada.
 
 
-# IV. Resultados de Competencia y Análisis de Error (25%)
+## IV. Resultados de Competencia y Análisis de Error (25%)
 
 
-## Pruebas de alcance máximo.
+### Pruebas de alcance máximo.
 
 Por cada objeto realiza mínimo tres pruebas para rellenar la tabla.
 

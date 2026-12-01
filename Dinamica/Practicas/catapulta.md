@@ -64,11 +64,13 @@ Debes usar editor de ecuaciones
 
 <span class="indicaciones">* El error porcentual es la comparación entre ambas</span>
 
-\\[
-e = 100 \frac{\lvert x_e - x_{max} \rvert}{x_e}
-\\]
+<span class="indicaciones">* El error porcentual es la comparación entre ambas</span>
 
-V02
+\[ e = 100 \frac{\lvert x_e - x_{max} \rvert}{x_e} \]
+
+<span class="indicaciones">
+
+V03
 
 <span class="indicaciones">* Subirán un vídeo corto entre 20 y 60 seg, pondrán el enlace</span>
 

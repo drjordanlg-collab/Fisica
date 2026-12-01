@@ -69,8 +69,6 @@ Debes usar editor de ecuaciones
 $$e = 100 \frac{\lvert x_e - x_{max} \rvert}{x_e}$$
 
 
-V05
-
 <span class="indicaciones">* Subirán un vídeo corto entre 20 y 60 seg, pondrán el enlace</span>
 
 | Objeto 1     |  |
@@ -80,6 +78,10 @@ V05
 |  |  |  |  |  |
 |  |  |  |  |  |
 | Enlace  a vídeo:  |
+
+| **Ángulo** | **Rapidez de salida (m/s)** | **Alcance experimental ($x_e$ - m)** | **Alcance teórico ($x_{max}$ - m)** | **Error porcentual (%)** |
+| :-: | :-: | :-: | :-: | :-: |
+| | | | | |
 
 
 

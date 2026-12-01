@@ -1,6 +1,5 @@
 ---
 layout: default
-title: Proyecto Experimental: Análisis Físico de Máquinas de Asedio
 ---
 # Proyecto Experimental: Análisis Físico de Máquinas de Asedio
 

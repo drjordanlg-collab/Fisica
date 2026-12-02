@@ -53,6 +53,7 @@ Trabajo y Energía:
 <hr>
 
 **Objeto 2:** 
+
 | **Ángulo** | **Rapidez de salida (m/s)** | **Alcance experimental ($x_e$ - m)** | **Alcance teórico ($x_{max}$ - m)** | **Error porcentual (%)** |
 | :-: | :-: | :-: | :-: | :-: |
 | | | | | |
